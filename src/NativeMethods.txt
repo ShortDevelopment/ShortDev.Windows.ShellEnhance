@@ -17,3 +17,11 @@ TRACK_POPUP_MENU_FLAGS
 HWND_TOPMOST
 
 PostMessage
+
+EnumDisplayMonitors
+GetNumberOfPhysicalMonitorsFromHMONITOR
+GetPhysicalMonitorsFromHMONITOR
+DestroyPhysicalMonitor
+GetMonitorCapabilities
+GetMonitorBrightness
+SetMonitorBrightness

@@ -7,13 +7,9 @@
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:controls="using:Microsoft.UI.Xaml.Controls" xmlns:appointments="using:Windows.ApplicationModel.Appointments"
     d:Width="350" d:Height="600"
-    mc:Ignorable="d"
-    RequestedTheme="Dark">
+    mc:Ignorable="d">
 
-    <Grid CornerRadius="10"
-            Background="{ThemeResource AcrylicInAppFillColorDefaultBrush}"
-            BorderThickness="1"
-            BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}">
+    <Grid Style="{StaticResource FlyoutStyle}">
         <Grid.RowDefinitions>
             <RowDefinition Height="auto" />
             <RowDefinition />

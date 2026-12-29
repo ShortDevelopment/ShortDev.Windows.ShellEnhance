@@ -7,13 +7,12 @@
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:controls="using:Microsoft.UI.Xaml.Controls"
     d:Width="300" d:Height="500"
-    mc:Ignorable="d"
-    RequestedTheme="Dark">
+    mc:Ignorable="d">
 
     <Border CornerRadius="10"
-            Background="{ThemeResource AcrylicInAppFillColorDefaultBrush}"
+            Background="{ThemeResource FlyoutBackgroundBrush}"
             BorderThickness="1"
-            BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}">
+            BorderBrush="{ThemeResource SurfaceStrokeColorDefaultBrush}">
         <Grid>
             <Grid.RowDefinitions>
                 <RowDefinition Height="auto" />
@@ -21,7 +20,7 @@
                 <RowDefinition Height="auto" />
             </Grid.RowDefinitions>
             <Grid Padding="10"
-              BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" BorderThickness="0,0,0,1">
+              BorderBrush="{ThemeResource SurfaceStrokeColorDefaultBrush}" BorderThickness="0,0,0,1">
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="auto" />
                     <ColumnDefinition />
@@ -33,7 +32,7 @@
                 <ListView x:Name="SelectPowerPlanListView" ItemClick="SelectPowerPlanListView_ItemClick" IsItemClickEnabled="True" />
             </StackPanel>
             <Grid Background="{ThemeResource AcrylicInAppFillColorBaseBrush}" Padding="10" Grid.Row="2"
-              BorderBrush="{ThemeResource CardStrokeColorDefaultBrush}" BorderThickness="0,1,0,0">
+              BorderBrush="{ThemeResource SurfaceStrokeColorDefaultBrush}" BorderThickness="0,1,0,0">
                 <HyperlinkButton Content="More Energy Settings" />
             </Grid>
         </Grid>

@@ -42,8 +42,10 @@ public static class Program
         Frame.Navigated += Frame_Navigated;
         Window.Content = Frame;
 
+        RegisterFlyout<BluetoothFlyoutPage>();
         RegisterFlyout<CalendarFlyoutPage>();
         RegisterFlyout<EnergyFlyoutPage>();
+        RegisterFlyout<MonitorsFlyoutPage>();
 
         Window.Dispatcher.ProcessEvents(CoreProcessEventsOption.ProcessUntilQuit);
     }
